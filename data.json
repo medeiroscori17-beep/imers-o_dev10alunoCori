@@ -1,0 +1,642 @@
+[
+   {
+    "nome": "Introdução à Programação com Python",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Curso introdutório de Python abordando lógica, variáveis, loops e funções.",
+    "duracao": "40h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/introducao-a-programacao-com-python"
+  },
+  {
+    "nome": "Google Cloud Skills Boost - Fundamentos",
+    "area": "tecnologia",
+    "tipo": "treinamento",
+    "descricao": "Treinamento introdutório para trabalhar com Google Cloud e conceitos de computação em nuvem.",
+    "duracao": "10h",
+    "plataforma": "google",
+    "certificacao": "sim",
+    "link": "https://www.cloudskillsboost.google/"
+  },
+  {
+    "nome": "Ciência de Dados para Iniciantes",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "Curso introdutório sobre estatística, manipulação de dados e visualização.",
+    "duracao": "20h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/ciencia-de-dados"
+  },
+  {
+    "nome": "JavaScript para Web",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Introdução ao JavaScript com foco em manipulação do DOM e páginas interativas.",
+    "duracao": "12h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/javascript"
+  },
+  {
+    "nome": "Curso de HTML e CSS",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Fundamentos de HTML5 e CSS3 para criação de páginas web.",
+    "duracao": "30h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/html-e-css-na-pratica"
+  },
+  {
+    "nome": "MIT - Introduction to Computer Science (CS50x)",
+    "area": "programação",
+    "tipo": "extensão",
+    "descricao": "Curso mundialmente conhecido de introdução à ciência da computação.",
+    "duracao": "80-120h",
+    "plataforma": "edx",
+    "certificacao": "não",
+    "link": "https://www.edx.org/courses/cs50s-introduction-to-computer-science"
+  },
+  {
+    "nome": "Introdução à Inteligência Artificial",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "Curso básico sobre IA, aprendizado de máquina e aplicações reais.",
+    "duracao": "15h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/inteligencia-artificial"
+  },
+  {
+    "nome": "Git e GitHub para iniciantes",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Aprenda versionamento, branches e GitHub com práticas reais.",
+    "duracao": "10h",
+    "plataforma": "Curso em Vídeo",
+    "certificacao": "sim",
+    "link": "https://www.cursoemvideo.com/curso/curso-de-git-e-github/"
+  },
+  {
+    "nome": "Lógica de Programação – Começando do Zero",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Lógica para quem nunca programou; conceitos básicos e exercícios.",
+    "duracao": "15h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/logica-de-programacao"
+  },
+  {
+    "nome": "Desenvolvimento Web – HTML, CSS e JS",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Curso prático de desenvolvimento web com foco no front-end.",
+    "duracao": "30h",
+    "plataforma": "senai",
+    "certificacao": "sim",
+    "link": "https://senai-curso-gratuito.com/desenvolvimento-web/"
+  },
+  {
+    "nome": "Introdução à Engenharia Ambiental",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Curso introdutório sobre princípios da engenharia ambiental, impactos e soluções sustentáveis.",
+    "duracao": "12h",
+    "plataforma": "Escola Virtual do Governo",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Sustentabilidade e Meio Ambiente",
+    "area": "meio ambiente",
+    "tipo": "curso",
+    "descricao": "Conceitos fundamentais de sustentabilidade, preservação ambiental e gestão ecológica.",
+    "duracao": "20h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br/cursos/sustentabilidade"
+  },
+  {
+    "nome": "Recursos Hídricos e Saneamento Básico",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Curso introdutório sobre gestão da água, saneamento e políticas de tratamento.",
+    "duracao": "15h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Energia Solar Fotovoltaica",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Fundamentos da energia solar, dimensionamento e aplicações.",
+    "duracao": "30h",
+    "plataforma": "senai",
+    "certificacao": "sim",
+    "link": "https://online.senai.br"
+  },
+  {
+    "nome": "Climatologia e Mudanças Climáticas",
+    "area": "meio ambiente",
+    "tipo": "curso",
+    "descricao": "Estudo do clima, efeito estufa e impactos ambientais globais.",
+    "duracao": "10h",
+    "plataforma": "coursera",
+    "certificacao": "não",
+    "link": "https://www.coursera.org/usp"
+  },
+  {
+    "nome": "Ecologia: Ecossistemas e Biodiversidade",
+    "area": "ciências da natureza",
+    "tipo": "curso",
+    "descricao": "Conceitos ecológicos, cadeias alimentares e conservação da biodiversidade.",
+    "duracao": "15h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Curso de Geoprocessamento com QGIS",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Introdução às ferramentas e aplicações do QGIS para análises espaciais.",
+    "duracao": "20h",
+    "plataforma": "Instituto Nacional de Pesquisas Espaciais",
+    "certificacao": "sim",
+    "link": "https://www.inpe.br"
+  },
+  {
+    "nome": "Introdução à Engenharia Civil",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Conceitos básicos de construção, estrutura e grandes obras.",
+    "duracao": "12h",
+    "plataforma": "Escola Virtual do Governo",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Determinação da Qualidade da Água",
+    "area": "meio ambiente",
+    "tipo": "curso",
+    "descricao": "Aprenda indicadores físico-químicos e microbiológicos para avaliar a qualidade hídrica.",
+    "duracao": "8h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Curso de Energias Renováveis",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Visão geral de energias limpas: solar, eólica, hídrica e biomassa.",
+    "duracao": "25h",
+    "plataforma": "Fundação Solar",
+    "certificacao": "não",
+    "link": "https://www.portalsolar.com.br"
+  },
+  {
+    "nome": "Introdução à Economia",
+    "area": "economia",
+    "tipo": "curso",
+    "descricao": "Conceitos fundamentais da economia, oferta e demanda, inflação, PIB e mercados.",
+    "duracao": "12h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Finanças Pessoais",
+    "area": "finanças",
+    "tipo": "curso",
+    "descricao": "Aprenda a organizar orçamento, poupar, investir e controlar gastos.",
+    "duracao": "20h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Empreendedorismo Digital",
+    "area": "empreendedorismo",
+    "tipo": "curso",
+    "descricao": "Fundamentos para criar negócios digitais, validação de ideias e primeiros passos.",
+    "duracao": "10h",
+    "plataforma": "sebrae",
+    "certificacao": "sim",
+    "link": "https://www.sebrae.com.br"
+  },
+  {
+    "nome": "Marketing Digital para Iniciantes",
+    "area": "gestão",
+    "tipo": "curso",
+    "descricao": "Introdução a estratégias digitais, redes sociais, SEO e presença online.",
+    "duracao": "15h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Economia Circular",
+    "area": "economia",
+    "tipo": "curso",
+    "descricao": "Entenda modelos sustentáveis que reduzem resíduos e otimização de recursos.",
+    "duracao": "8h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Gestão de Projetos - Fundamentos",
+    "area": "gestão",
+    "tipo": "curso",
+    "descricao": "Introdução a metodologias, ciclo de vida de projetos e boas práticas.",
+    "duracao": "15h",
+    "plataforma": "Escola Virtual do Governo",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Empreender com Pouco Dinheiro",
+    "area": "empreendedorismo",
+    "tipo": "curso",
+    "descricao": "Como iniciar pequenos negócios com baixo investimento e alta criatividade.",
+    "duracao": "6h",
+    "plataforma": "sebrae",
+    "certificacao": "sim",
+    "link": "https://www.sebrae.com.br"
+  },
+  {
+    "nome": "Introdução à Bolsa de Valores",
+    "area": "finanças",
+    "tipo": "curso",
+    "descricao": "Aprenda conceitos básicos de renda variável, ações e funcionamento da bolsa.",
+    "duracao": "10h",
+    "plataforma": "B3 Educação",
+    "certificacao": "sim",
+    "link": "https://educacao.b3.com.br"
+  },
+  {
+    "nome": "Noções de Administração Pública",
+    "area": "gestão",
+    "tipo": "curso",
+    "descricao": "Princípios de gestão pública, estruturas organizacionais e políticas públicas.",
+    "duracao": "20h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Economia Comportamental para Iniciantes",
+    "area": "economia",
+    "tipo": "curso",
+    "descricao": "Aprenda como emoções e cognição influenciam decisões econômicas.",
+    "duracao": "12h",
+    "plataforma": "coursera",
+    "certificacao": "não",
+    "link": "https://www.coursera.org"
+  },
+  {
+    "nome": "Introdução ao Desenvolvimento Web",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Fundamentos de HTML, CSS e JavaScript para iniciantes.",
+    "duracao": "20h",
+    "plataforma": "Curso em Vídeo",
+    "certificacao": "sim",
+    "link": "https://www.cursoemvideo.com"
+  },
+  {
+    "nome": "Programação em Python para Iniciantes",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Primeiros passos com Python, variáveis, listas, loops e funções.",
+    "duracao": "8h",
+    "plataforma": "udemy",
+    "certificacao": "não",
+    "link": "https://www.udemy.com"
+  },
+  {
+    "nome": "Introdução à Inteligência Artificial",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "Conceitos gerais de IA, algoritmos, aplicações e impactos sociais.",
+    "duracao": "10h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Computação em Nuvem – Fundamentos",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "O que é cloud computing, serviços básicos e provedores como Google, AWS e Azure.",
+    "duracao": "8h",
+    "plataforma": "google",
+    "certificacao": "sim",
+    "link": "https://www.cloudskillsboost.google"
+  },
+  {
+    "nome": "Introdução à Cibersegurança",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "Fundamentos de segurança digital, boas práticas e conceitos de proteção online.",
+    "duracao": "6h",
+    "plataforma": "cisco",
+    "certificacao": "sim",
+    "link": "https://www.netacad.com"
+  },
+  {
+    "nome": "Desenvolvimento de Apps com MIT App Inventor",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Criação de aplicativos simples usando programação por blocos.",
+    "duracao": "10h",
+    "plataforma": "mit",
+    "certificacao": "não",
+    "link": "https://appinventor.mit.edu"
+  },
+  {
+    "nome": "Algoritmos e Pensamento Computacional",
+    "area": "programação",
+    "tipo": "curso",
+    "descricao": "Aprenda a resolver problemas com lógica e raciocínio estruturado.",
+    "duracao": "10h",
+    "plataforma": "coursera",
+    "certificacao": "não",
+    "link": "https://www.coursera.org"
+  },
+  {
+    "nome": "OBMEP — Olimpíada Brasileira de Matemática das Escolas Públicas",
+    "area": "matemática",
+    "tipo": "olimpíada",
+    "descricao": "Maior olimpíada de matemática do Brasil, com provas e materiais gratuitos online.",
+    "duracao": "variável",
+    "plataforma": "OBMEP",
+    "certificacao": "sim",
+    "link": "https://www.obmep.org.br"
+  },
+  {
+    "nome": "OBF — Olimpíada Brasileira de Física",
+    "area": "física",
+    "tipo": "olimpíada",
+    "descricao": "Competição nacional com provas teóricas e materiais gratuitos para estudo.",
+    "duracao": "variável",
+    "plataforma": "sbf",
+    "certificacao": "sim",
+    "link": "http://www.sbfisica.org.br/olimpiadas"
+  },
+  {
+    "nome": "OBA — Olimpíada Brasileira de Astronomia e Astronáutica",
+    "area": "astronomia",
+    "tipo": "olimpíada",
+    "descricao": "Olimpíada anual com foco em Astronomia, Astronáutica e ciências espaciais.",
+    "duracao": "variável",
+    "plataforma": "oba",
+    "certificacao": "sim",
+    "link": "https://www.oba.org.br"
+  },
+  {
+    "nome": "OBFEP — Olimpíada Brasileira de Física das Escolas Públicas",
+    "area": "física",
+    "tipo": "olimpíada",
+    "descricao": "Versão da Olimpíada Brasileira de Física dedicada exclusivamente a escolas públicas.",
+    "duracao": "variável",
+    "plataforma": "sbf",
+    "certificacao": "sim",
+    "link": "http://www.sbfisica.org.br/olimpiadas/obfep"
+  },
+  {
+    "nome": "Curso de Matemática Básica",
+    "area": "matemática",
+    "tipo": "curso",
+    "descricao": "Revisão de fundamentos matemáticos: frações, equações, porcentagem e álgebra.",
+    "duracao": "20h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Introdução à Física",
+    "area": "física",
+    "tipo": "curso",
+    "descricao": "Fundamentos de mecânica, energia, movimento e conceitos iniciais de física.",
+    "duracao": "16h",
+    "plataforma": "Curso em Vídeo",
+    "certificacao": "sim",
+    "link": "https://www.cursoemvideo.com"
+  },
+  {
+    "nome": "Introdução às Ciências Espaciais",
+    "area": "astronomia",
+    "tipo": "curso",
+    "descricao": "Conceitos iniciais sobre astronomia, satélites, foguetes e exploração espacial.",
+    "duracao": "10h",
+    "plataforma": "nasa",
+    "certificacao": "não",
+    "link": "https://www.nasa.gov/education"
+  },
+  {
+    "nome": "Introdução à Química Geral",
+    "area": "química",
+    "tipo": "curso",
+    "descricao": "Estrutura atômica, ligações químicas, reações e estequiometria.",
+    "duracao": "12h",
+    "plataforma": "enap",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Ciência para Todos — Conceitos Fundamentais",
+    "area": "ciências",
+    "tipo": "curso",
+    "descricao": "Curso multidisciplinar com bases de biologia, química e física.",
+    "duracao": "10h",
+    "plataforma": "coursera",
+    "certificacao": "não",
+    "link": "https://www.coursera.org"
+  },
+  {
+    "nome": "Curso de Estatística Básica",
+    "area": "matemática",
+    "tipo": "curso",
+    "descricao": "Probabilidade, média, variância, gráficos e análise inicial de dados.",
+    "duracao": "15h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Fundamentos de Robótica",
+    "area": "engenharia",
+    "tipo": "curso",
+    "descricao": "Curso introdutório sobre os princípios de robótica, sensores, atuadores e aplicações modernas.",
+    "duracao": "30h",
+    "plataforma": "udemy",
+    "certificacao": "sim",
+    "link": "https://www.udemy.com"
+  },
+  {
+    "nome": "Introdução à Psicologia",
+    "area": "ciências humanas",
+    "tipo": "curso",
+    "descricao": "Curso básico sobre conceitos fundamentais da psicologia moderna, abordando comportamento humano e processos mentais.",
+    "duracao": "10h",
+    "plataforma": "fecap",
+    "certificacao": "sim",
+    "link": "https://www.fecap.br"
+  },
+  {
+    "nome": "Criação de Conteúdo para Redes Sociais",
+    "area": "comunicação",
+    "tipo": "curso",
+    "descricao": "Aprenda técnicas para criar posts, vídeos e estratégias de engajamento para diferentes redes sociais.",
+    "duracao": "12h",
+    "plataforma": "domestika",
+    "certificacao": "não",
+    "link": "https://www.domestika.org"
+  },
+  {
+    "nome": "Design Thinking para Inovação",
+    "area": "inovação",
+    "tipo": "curso",
+    "descricao": "Aprenda a metodologia Design Thinking para resolver problemas complexos com foco em criatividade e inovação.",
+    "duracao": "5h",
+    "plataforma": "sebrae",
+    "certificacao": "sim",
+    "link": "https://www.sebrae.com.br"
+  },
+  {
+    "nome": "Ética e Cidadania",
+    "area": "ciências humanas",
+    "tipo": "curso",
+    "descricao": "Reflexão sobre filosofia moral, ética no cotidiano e participação cidadã.",
+    "duracao": "8h",
+    "plataforma": "Escola Virtual do Governo",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Introdução ao Excel",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "Curso para iniciantes no uso do Excel, abordando fórmulas, gráficos e organização de dados.",
+    "duracao": "6h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Oratória e Comunicação Eficaz",
+    "area": "comunicação",
+    "tipo": "curso",
+    "descricao": "Curso voltado ao desenvolvimento de habilidades de fala, postura, clareza e autoconfiança ao se comunicar.",
+    "duracao": "4h",
+    "plataforma": "udemy",
+    "certificacao": "não",
+    "link": "https://www.udemy.com"
+  },
+  {
+    "nome": "Finanças Pessoais para Jovens",
+    "area": "finanças",
+    "tipo": "curso",
+    "descricao": "Introdução à educação financeira com foco em jovens: orçamento, controle de gastos, poupança e juros.",
+    "duracao": "6h",
+    "plataforma": "fgv",
+    "certificacao": "sim",
+    "link": "https://www.portal.fgv.br"
+  },
+  {
+    "nome": "Fotografia com o Celular",
+    "area": "arte e criatividade",
+    "tipo": "curso",
+    "descricao": "Aprenda técnicas práticas para fotografar melhor usando apenas o celular.",
+    "duracao": "10h",
+    "plataforma": "domestika",
+    "certificacao": "não",
+    "link": "https://www.domestika.org"
+  },
+  {
+    "nome": "Fundamentos da Administração",
+    "area": "administração",
+    "tipo": "curso",
+    "descricao": "Conceitos essenciais de gestão, planejamento estratégico e processos organizacionais.",
+    "duracao": "12h",
+    "plataforma": "Escola Virtual do Governo",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  },
+  {
+    "nome": "Criatividade e Solução de Problemas",
+    "area": "criatividade",
+    "tipo": "curso",
+    "descricao": "Técnicas para estimular pensamento criativo e resolver problemas de forma inovadora.",
+    "duracao": "4h",
+    "plataforma": "sebrae",
+    "certificacao": "sim",
+    "link": "https://www.sebrae.com.br"
+  },
+  {
+    "nome": "História da Arte: Introdução",
+    "area": "história",
+    "tipo": "curso",
+    "descricao": "Panorama geral dos principais movimentos artísticos da antiguidade à modernidade.",
+    "duracao": "6h",
+    "plataforma": "coursera",
+    "certificacao": "não",
+    "link": "https://www.coursera.org"
+  },
+  {
+    "nome": "Como Montar seu Primeiro Currículo",
+    "area": "desenvolvimento profissional",
+    "tipo": "curso",
+    "descricao": "Guia prático para jovens criarem currículos objetivos e profissionais.",
+    "duracao": "2h",
+    "plataforma": "udemy",
+    "certificacao": "não",
+    "link": "https://www.udemy.com"
+  },
+  {
+    "nome": "Introdução ao Pensamento Computacional",
+    "area": "tecnologia",
+    "tipo": "curso",
+    "descricao": "Desenvolva raciocínio lógico e habilidades de decomposição, padrões e algoritmos.",
+    "duracao": "20h",
+    "plataforma": "Fundação Bradesco",
+    "certificacao": "sim",
+    "link": "https://www.ev.org.br"
+  },
+  {
+    "nome": "Ambientalismo e Sustentabilidade",
+    "area": "meio ambiente",
+    "tipo": "curso",
+    "descricao": "Fundamentos de sustentabilidade, ESG, mudanças climáticas e preservação ambiental.",
+    "duracao": "8h",
+    "plataforma": "fgv",
+    "certificacao": "sim",
+    "link": "https://www.portal.fgv.br"
+  },
+  {
+    "nome": "Edição de Vídeo para Iniciantes",
+    "area": "audiovisual",
+    "tipo": "curso",
+    "descricao": "Aprenda edição básica usando softwares gratuitos, cortes, transições e trilha sonora.",
+    "duracao": "5h",
+    "plataforma": "youtube",
+    "certificacao": "não",
+    "link": "https://www.youtube.com/creators"
+  },
+  {
+    "nome": "Introdução à Sociologia",
+    "area": "ciências humanas",
+    "tipo": "curso",
+    "descricao": "Conceitos básicos de sociologia, cultura, sociedade, instituições e desigualdades.",
+    "duracao": "15h",
+    "plataforma": "Escola Virtual do Governo",
+    "certificacao": "sim",
+    "link": "https://www.escolavirtual.gov.br"
+  }
+]

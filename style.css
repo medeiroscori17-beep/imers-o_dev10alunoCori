@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap');
+
+* { /* Seletor universal que aplica as regras a todos os elementos da página. */
+    box-sizing: border-box; /* Garante que o padding e a borda sejam incluídos no tamanho total do elemento, não adicionados a ele. */
+}
+
+:root { /* Pseudo-classe que representa o elemento raiz (<html>), usada para declarar variáveis CSS globais. */
+    --primary-color: #33c160; /* Define uma variável para a cor primária (azul claro). */
+    --secondary-color: #202124; /* Define uma variável para a cor secundária (cinza claro). */
+    --tertiary-color: #9aa0a6; /* Define uma variável para a cor terciária (cinza médio). */
+    --bg-color: #e8eaed; /* Define uma variável para a cor de fundo (cinza escuro). */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do navegador para o corpo da página. */
+    background: var(--bg-color); /* Define a cor de fundo do corpo usando a variável --bg-color. */
+    color: var(--secondary-color); /* Define a cor padrão do texto usando a variável --secondary-color. */
+
+    font-family: "Special Gothic Expanded One", sans-serif;
+}
+
+header {
+    padding: 2rem 1rem; /* Define o espaçamento interno (2rem em cima/baixo, 1rem nas laterais). */
+    display: flex; /* Ativa o layout flexbox para alinhar os itens filhos. */
+    align-items: center; /* Alinha os itens verticalmente ao centro. */
+    justify-content: space-around; /* Distribui os itens com espaço igual ao redor deles. */
+    position: sticky; /* Mantém o cabeçalho fixo no topo da tela ao rolar. */
+    top: 0; /* Define a posição do topo para o elemento "sticky". */
+    background: var(--bg-color); /* Define a cor de fundo do cabeçalho. */
+    z-index: 10; /* Garante que o cabeçalho fique acima de outros elementos na página. */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma borda sutil na parte inferior. */
+    gap: 1rem; /* Cria um espaçamento de 1rem entre os itens do cabeçalho. */
+}
+
+header h1 {
+    font-size: 1.5rem; /* Define o tamanho da fonte do título. */
+    margin: 0; /* Remove qualquer margem padrão do h1. */
+    font-weight: 500; /* Define o peso da fonte como médio. */
+    white-space: nowrap; /* Impede que o texto do título quebre em várias linhas. */
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Define o espaçamento interno do campo de texto. */
+    border-radius: 1rem; /* Arredonda as bordas do campo de texto. */
+    border: 1px solid var(--tertiary-color); /* Define uma borda com a cor terciária. */
+    background: var(--bg-color); /* Define a cor de fundo do campo. */
+    font-family: inherit; /* Faz com que o campo de texto herde a fonte do elemento pai. */
+    font-size: 1.5rem; /* Define o tamanho da fonte do texto digitado. */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades. */
+    width: 30rem; /* Define a largura do campo de texto. */
+    color: var(--secondary-color); /* Define a cor do texto digitado. */
+    margin-right: .5rem; /* Adiciona uma margem à direita do campo. */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Define o tamanho da fonte para o texto do placeholder. */
+    font-weight: 300; /* Define o peso da fonte do placeholder como leve. */
+    color: var(--tertiary-color); /* Define a cor do texto do placeholder. */
+}
+
+div input:focus {
+    outline: none; /* Remove a borda de foco padrão do navegador. */
+    border-color: var(--bg-color); /* Muda a cor da borda quando o campo está em foco. */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra para indicar que o campo está focado. */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Define o espaçamento interno do botão. */
+    border-radius: 1rem; /* Arredonda as bordas do botão. */
+    border: none; /* Remove a borda padrão do botão. */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar o mouse sobre o botão. */
+    font-family: inherit; /* Faz com que o botão herde a fonte do elemento pai. */
+    font-weight: 500; /* Define o peso da fonte do texto do botão. */
+    font-size: 1rem; /* Define o tamanho da fonte do texto do botão. */
+    white-space: nowrap; /* Impede que o texto do botão quebre em várias linhas. */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Adiciona uma transição suave para a cor de fundo e a cor do texto. */
+    background-color: var(--bg-color); /* Define a cor de fundo do botão. */
+    color: var(--secondary-color); /* Define a cor do texto do botão. */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda sutil ao botão. */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color); /* Muda a cor de fundo do botão ao passar o mouse. */
+    color: var(--bg-color); /* Muda a cor do texto do botão ao passar o mouse. */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra ao redor do botão ao passar o mouse. */
+}
+
+.info-box {
+    max-width: 80rem; /* Mesma largura máxima do conteúdo principal para consistência */
+    margin: 0 auto 1.5rem auto; /* Centraliza e adiciona espaçamento vertical */
+    padding: 1.5rem; /* Espaçamento interno */
+    background-color: var(--bg-color); /* Cor de fundo */
+    border: 1px solid var(--tertiary-color); /* Borda sutil */
+    border-radius: 1rem; /* Bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    text-align: center; /* Centraliza o texto dentro da caixa */
+    color: var(--secondary-color); /* Cor do texto */
+    font-size: 1rem; /* Tamanho da fonte */
+    line-height: 1.6; /* Espaçamento entre linhas */
+}
+
+.info-box h3 {
+    margin-top: 0; /* Remove a margem superior */
+    margin-bottom: 1rem; /* Adiciona espaço abaixo do título */
+    font-size: 1.2rem; /* Tamanho da fonte do título */
+    color: var(--primary-color); /* Cor do título, usando a cor primária para destaque */
+    font-weight: 500; /* Peso da fonte */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Cria um efeito de clique diminuindo levemente o tamanho do botão. */
+}
+
+main {
+    overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo for maior que a área visível. */
+    max-width: 80rem; /* Define a largura máxima para o conteúdo principal. */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente. */
+    margin-top: 2rem; /* Adiciona uma margem no topo do conteúdo principal. */
+    height: calc(100vh - 10rem - 4rem); /* Calcula a altura para preencher o espaço restante da tela (altura da viewport - altura do header - altura do footer). */
+    padding: 0.5rem 1rem 0 1rem; /* Adiciona espaçamento interno (topo, laterais, fundo). */
+}
+
+article {
+    background: none; /* Define o fundo como transparente. */
+    border-radius: 1rem; /* Arredonda as bordas do card. */
+    padding: 1rem 0.75rem; /* Adiciona espaçamento interno (topo/baixo e laterais). */
+    margin-bottom: 1.25rem; /* Adiciona uma margem na parte inferior de cada artigo. */
+    box-shadow: none; /* Remove qualquer sombra do artigo. */
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease; /* Adiciona uma transição suave para a cor de fundo, borda e transformação. */
+    border: 1px solid var(--secondary-color); /* Adiciona uma borda com a cor secundária. */
+}
+
+article:hover {
+    transform: scale(1.01); /* Aumenta ligeiramente o tamanho do artigo ao passar o mouse. */
+    cursor: pointer; /* Muda o cursor para uma mão para indicar que é clicável. */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem superior do título do artigo. */
+    font-weight: 600; /* Define o peso da fonte como semi-negrito. */
+    font-size: 1.6rem; /* Define o tamanho da fonte do título do artigo. */
+    border-bottom: none; /* Remove a borda inferior. */
+    padding-bottom: 0; /* Remove o espaçamento interno inferior. */
+    margin-bottom: 0.25rem; /* Adiciona uma pequena margem inferior. */
+    color: var(--primary-color); /* Define a cor do título usando a variável de cor primária. */
+}
+
+article p {
+    margin: 0.5rem 0; /* Adiciona margem em cima e embaixo do parágrafo. */
+    line-height: 1.6; /* Aumenta o espaçamento entre as linhas para melhor legibilidade. */
+    font-size: 1rem; /* Define o tamanho da fonte do parágrafo. */
+    margin-bottom: 0.5rem; /* Adiciona uma margem inferior. */
+    color: var(--secondary-color); /* Define a cor do texto do parágrafo. */
+}
+
+article p strong {
+    color: var(--tertiary-color); /* Define a cor para o texto em negrito dentro de um parágrafo. */
+    font-weight: 400; /* Define o peso da fonte como normal. */
+}
+
+article a {
+    color: var(--primary-color); /* Define a cor dos links dentro de um artigo. */
+    text-decoration: none; /* Remove o sublinhado padrão dos links. */
+    font-weight: 200; /* Define o peso da fonte como extra-leve. */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona um sublinhado ao link quando o mouse passa por cima. */
+}
+
+.footer {
+    position: absolute; /* Posiciona o rodapé em relação ao ancestral posicionado mais próximo. */
+    bottom: 0; /* Alinha o rodapé na parte inferior da página. */
+    left: 0; /* Alinha o rodapé à esquerda da página. */
+    width: 100%; /* Faz o rodapé ocupar 100% da largura. */
+    color: var(--tertiary-color); /* Define a cor do texto do rodapé. */
+    background-color: var(--bg-color); /* Define a cor de fundo do rodapé. */
+    padding: 15px 20px; /* Define o espaçamento interno do rodapé. */
+    border-top: 1px solid #3c4043; /* Adiciona uma linha divisória no topo do rodapé. */
+    font-size: 0.8rem; /* Define o tamanho da fonte do texto do rodapé. */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Define a cor do texto para a localização no rodapé. */
+    margin-bottom: 10px; /* Adiciona uma margem inferior. */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores de lista (bolinhas). */
+    display: flex; /* Ativa o layout flexbox para os links. */
+    flex-wrap: wrap; /* Permite que os links quebrem para a próxima linha se não houver espaço. */
+    justify-content: center; /* Centraliza os links horizontalmente. */
+    gap: 15px; /* Cria um espaçamento entre os links. */
+}
+
+.footer-links a {
+    color: var(--secondary-color); /* Define a cor dos links no rodapé. */
+    text-decoration: none; /* Remove o sublinhado dos links. */
+    transition: color 0.2s; /* Adiciona uma transição suave para a cor do link. */
+}
+
+.footer-links a:hover {
+    color: var(--accent-color); /* Muda a cor do link ao passar o mouse (nota: --accent-color não está definido). */
+}
+
+@media (max-width: 768px) { /* Inicia um bloco de media query para telas com largura máxima de 768px (tablets, etc.). */
+    header { /* Estiliza o cabeçalho para telas menores. */
+        flex-direction: column; /* Empilha os itens do cabeçalho verticalmente. */
+        padding: 1rem; /* Reduz o espaçamento interno do cabeçalho. */
+    }
+
+    header h1 { /* Estiliza o título do cabeçalho para telas menores. */
+        text-align: center; /* Centraliza o texto do título. */
+        margin-bottom: 1rem; /* Adiciona uma margem inferior ao título. */
+    }
+
+    div input { /* Estiliza o campo de busca para telas menores. */
+        width: 90vw; /* Define a largura como 90% da largura da viewport. */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte. */
+    }
+
+    main { /* Estiliza o conteúdo principal para telas menores. */
+        padding: 0 1rem; /* Adiciona espaçamento lateral. */
+    }
+
+    article:hover { /* Modifica o efeito hover do artigo para telas menores. */
+        transform: none; /* Remove o efeito de escala para evitar problemas de layout em dispositivos móveis. */
+    }
+}
+
+@media (max-width: 480px) { /* Inicia um bloco de media query para telas com largura máxima de 480px (smartphones). */
+    header h1 { /* Estiliza o título do cabeçalho para telas muito pequenas. */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte do título. */
+        max-width: 70%; /* Define uma largura máxima para o título. */
+        word-wrap: break-word; /* Permite que palavras longas quebrem para a próxima linha. */
+    }
+
+    div input, /* Estiliza o campo de busca e seu placeholder para telas muito pequenas. */
+    div input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte. */
+    }
+
+    article h2 { /* Estiliza o título do artigo para telas muito pequenas. */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte. */
+    }
+
+    div { /* Estiliza a div que contém o input e o botão para telas muito pequenas. */
+        display: flex; /* Ativa o layout flexbox. */
+        align-items: center; /* Alinha os itens verticalmente ao centro. */
+        justify-content: center; /* Centraliza os itens horizontalmente. */
+        flex-direction: column; /* Empilha os itens verticalmente. */
+        gap: 0.5rem; /* Adiciona um pequeno espaçamento entre os itens. */
+    }
+
+    .footer { /* Estiliza o rodapé para telas muito pequenas. */
+        display: none; /* Oculta o rodapé para economizar espaço. */
+    }
+
+    button { /* Estiliza o botão para telas muito pequenas. */
+        margin-top: 1rem; /* Adiciona uma margem no topo do botão. */
+    }
+}
